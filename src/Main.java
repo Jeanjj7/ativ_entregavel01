@@ -11,9 +11,12 @@ public class Main {
         for (Veiculo v : lista) {
             v.exibir();
 
-            if (v instanceof Entregavel) {
+            if (v instanceof Moto1) {
                 ((Entregavel) v).realizarEntrega("Rua das graças da bilola");
             }
+            else if (v instanceof Bicicleta) {
+            ((Entregavel) v).realizarEntrega("Rua das bixas");
+        }
 
             System.out.println("------------------------------");
         }
